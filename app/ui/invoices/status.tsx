@@ -12,9 +12,6 @@ export default function InvoiceStatus({ status }: { status: string }) {
         },
       )}
     >
-      <p
-      className = {clsx('flex flex-wrap', {'bg-gray-400': status==="pending", 'bg-yellow-200': status==="paid"})}
-      >{status}</p>
       {status === 'pending' ? (
         <>
           Pending
